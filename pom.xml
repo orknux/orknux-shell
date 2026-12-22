@@ -6,7 +6,7 @@
 
     <groupId>io.mszymanski.orknux</groupId>
     <artifactId>orknux-shell</artifactId>
-    <version>1.0.54</version>
+    <version>1.0.55</version>
     <name>Orknux Shell</name>
     <description>Orknux in the terminal: a chat with an agent that can run commands on this computer.</description>
 
@@ -14,7 +14,7 @@
         <java.version>25</java.version>
         <kotlin.version>2.4.10</kotlin.version>
         <jline.version>3.30.17</jline.version>
-        <jackson.version>2.21.4</jackson.version>
+        <jackson.version>2.21.10</jackson.version>
         <jlayer.version>1.0.1</jlayer.version>
         <junit.version>6.0.3</junit.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>

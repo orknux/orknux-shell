@@ -4,6 +4,14 @@ Each release's section is its notes, on GitHub and on orknux.ai, and is what
 `/update` shows before it installs. Written before the tag: the release job
 refuses a tag with no section here.
 
+## 1.0.55
+
+### Fixed
+
+- Security: the JSON library (jackson-databind) is updated to 2.21.10. The
+  version before it could be made to use too much memory or time by crafted
+  JSON, and had several smaller flaws. No change to how the shell behaves.
+
 ## 1.0.54
 
 ### Changed
